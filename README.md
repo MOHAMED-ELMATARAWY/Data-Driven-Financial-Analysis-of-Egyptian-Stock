@@ -35,7 +35,7 @@ An end-to-end financial analytics and business intelligence project evaluating *
 - **Partner / Training Provider:** YAT Learning Solutions
 - **Target Market:** Egyptian Exchange (EGX)
 - **Companies Analyzed:** **Fawry** & **eFinance**
-- **Data Coverage:** 5 years of financial statement records across **4,640 rows**
+- **Data Coverage:** 4 years of financial statement records across **4,640 rows**
 - **Core Goal:** Analyze financial statement performance, revenue and profitability trends, liquidity and solvency/efficiency indicators, and comparative benchmarks across both companies through repeatable SQL/Python pipelines and executive interactive dashboards.
 
 ---
@@ -70,7 +70,7 @@ To keep financial reporting clear, consistent, and executive-ready across dashbo
 ---
 
 ## Key Deliverables
-1. **Data Cleaning & Preparation:** Structuring and validating 4,640 rows covering 5 years of financial records for Fawry and eFinance.
+1. **Data Cleaning & Preparation:** Structuring and validating 4,640 rows covering 4 years of financial records for Fawry and eFinance.
 2. **Analytical Querying & Scripting:** Extracting financial metrics and comparative ratios using SQL and Python.
 3. **Interactive BI Dashboards & Reports:** Building multi-tool visualizations in Power BI, Tableau, and Excel with standardized `M`/`B` formatting, P&L conditional formatting, and brand palettes (`#1B4B57` and `#B40000`).
 4. **Presentation & Documentation:** Delivering both a structured presentation deck and a written English project report.
