@@ -2,11 +2,11 @@
 Python-based financial analysis and data visualization tools for the Egyptian Stock Market (EGX)
 # Data-Driven Financial Analysis of EGX-Listed Companies
 
-An end-to-end financial analytics project evaluating **5 years of financial data (4,640 rows)** for **Fawry** and **eFinance** listed on the **Egyptian Exchange (EGX)**, covering financial statement performance, trend evaluation, and comparative insights.
+An end-to-end financial analytics project evaluating **4 years of financial data (4,640 rows)** for **Fawry** and **eFinance** listed on the **Egyptian Exchange (EGX)**, covering financial statement performance, trend evaluation, and comparative insights.
 
 ## Project Overview
 - **Focus Companies:** Fawry & eFinance (EGX)
-- **Dataset Scope:** 5 years of financial records across 4,640 rows
+- **Dataset Scope:** 4 years of financial records across 4,640 rows
 - **Key Deliverables:**
   - Interactive dashboards and reporting (`Power BI`, `Tableau`, `Excel`)
   - Data querying, transformation, and analysis (`SQL`, `Python`)
