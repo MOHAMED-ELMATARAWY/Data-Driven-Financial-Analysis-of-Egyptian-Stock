@@ -1,76 +1,101 @@
 # Data-Driven-Financial-Analysis-of-Egyptian-Stock
 Python-based financial analysis and data visualization tools for the Egyptian Stock Market (EGX)
-# Data-Driven Financial Analysis of EGX-Listed Companies
+# Financial Performance Dashboard – EGX (eFinance & Fawry)
 
-An end-to-end financial analytics project evaluating **4 years of financial data (4,640 rows)** for **Fawry** and **eFinance** listed on the **Egyptian Exchange (EGX)**, covering financial statement performance, trend evaluation, and comparative insights.
+📎 **Project Name:**
+Financial Performance Dashboard – EGX (eFinance & Fawry)
 
-## Project Overview
-- **Focus Companies:** Fawry & eFinance (EGX)
-- **Dataset Scope:** 4 years of financial records across 4,640 rows
-- **Key Deliverables:**
-  - Interactive dashboards and reporting (`Power BI`, `Tableau`, `Excel`)
-  - Data querying, transformation, and analysis (`SQL`, `Python`)
-  - Executive presentation & written project report
+📌 **Project Overview:**
+This DEPI project analyzes the financial performance of two EGX-listed companies, eFinance and Fawry, using four years of quarterly financial statements (Q1–Q4, in EGP million). The analysis covers profitability, financial position, cash flow, and key financial ratios, and compares the two companies to support investment decisions.
 
-## Repository Contents
-- `EGX_Financial_Analysis_Presentation(1).pptx` — Project presentation deck
-- `Power_BI_Project_Report_EN.docx` — Detailed project report
-- `new sql.sql` — SQL queries and data logic
-- `PYTHON FINAL.zip` — Python analysis scripts and notebooks
-- `power bi statemnt.zip` — Power BI files and assets
-- `data. tablaeu.zip` — Tableau workbook and data files
+👥 **Team Members:**
 
-## Tools & Stack
-- **BI & Visualization:** Power BI, Tableau, Microsoft Excel
-- **Data & Scripting:** SQL, Python
-- **Version Control:** Git & GitHub
-# Data-Driven Financial Analysis of EGX-Listed Companies (تحليل القوائم المالية للشركات المدرجة بالبورصة المصرية)
+- Aml Mohamed Abdel Rady
+- Norhan Ghamry Emam
+- Ruqaya Mostafa Salim
+- Ahmed Zaki Fahim
+- Mohamed Hassan Mohamed
 
-An end-to-end financial analytics and business intelligence project evaluating **5 years of financial data (4,640 rows)** for **Fawry** and **eFinance** listed on the **Egyptian Exchange (EGX)**, developed as a graduation project under the **Digital Egypt Pioneers Initiative (DEPI — مبادرة رواد مصر الرقمية)**, Junior Data Analyst track (`YAT785B_CAI5_DAT1_G1_DEPI5` with YAT Learning Solutions).
+📎🎓 **Instructor**
+Dr. Amal Mahmoud
 
----
+🏷️ **Track & Group**
+Digital Egypt Pioneers Initiative (DEPI) — Junior Data Analysis
+Group: `YAT785B_CAI5_DAT1_G1_DEPI5`
 
-## Project Context & Objective
-- **Program / Track:** Digital Egypt Pioneers Initiative (DEPI) — Junior Data Analyst Track (`YAT785B_CAI5_DAT1_G1_DEPI5`)
-- **Partner / Training Provider:** YAT Learning Solutions
-- **Target Market:** Egyptian Exchange (EGX)
-- **Companies Analyzed:** **Fawry** & **eFinance**
-- **Data Coverage:** 4 years of financial statement records across **4,640 rows**
-- **Core Goal:** Analyze financial statement performance, revenue and profitability trends, liquidity and solvency/efficiency indicators, and comparative benchmarks across both companies through repeatable SQL/Python pipelines and executive interactive dashboards.
+🎯 **Project Objectives:**
 
----
+- Collect, clean, and structure quarterly financial statements for eFinance and Fawry.
+- Build an analytical data model and calculate key financial KPIs and ratios.
+- Validate the balance sheet (Assets = Liabilities + Equity) for every company and quarter.
+- Compare the two companies across profitability, leverage, and cash generation.
+- Present the findings through five interactive dashboards that give actionable investment insights.
 
-## Formatting & Visual Standards
-To keep financial reporting clear, consistent, and executive-ready across dashboards and tables:
-- **Unit Abbreviations:** Millions abbreviated with **`M`** and billions abbreviated with **`B`**.
-- **Financial Tables:** Conditional formatting applied to **Profit and Loss (P&L)** tables to highlight variances, margins, and performance shifts.
-- **Brand Color Palettes:** Chart themes aligned with corporate brand identity hex codes:
-  - **Fawry:** `#1B4B57`
-  - **eFinance:** `#B40000`
+📊 **Key KPIs:**
 
----
+| Category | KPIs |
+|---|---|
+| Growth | Revenue |
+| Profitability | EBITDA, Net Income, Margins |
+| Cash | Free Cash Flow (FCF) |
+| Returns | Return on Equity (ROE) |
+| Leverage | Debt-to-Equity (D/E) |
 
-## Technical Stack & Tools
-- **Business Intelligence & Dashboards:** Microsoft Power BI, Tableau, Microsoft Excel
-- **Database & Querying:** SQL (MySQL Workbench, SQL Server Management Studio 22)
-- **Programming & Data Analysis:** Python (Anaconda3, Jupyter Notebook)
-- **Version Control & Portfolio:** Git, GitHub (`MOHAMED-ELMATARAWY`), Portfolium
+🖥️ **Dashboards (5):**
 
----
+1. **Overview** — Headline KPIs and company comparison.
+2. **Profit & Loss** — Revenue, EBITDA, net income, and margins over time.
+3. **Balance Sheet** — Assets, liabilities, equity, and validation check.
+4. **Cash Flow** — Operating, investing, financing cash flows, and FCF.
+5. **Statistics** — Financial ratios and statistical comparison of both companies.
 
-## Repository Contents
-- `EGX_Financial_Analysis_Presentation(1).pptx` — Executive presentation summarizing methodology, financial findings, and recommendations
-- `Power_BI_Project_Report_EN.docx` — Written project report documenting the analytical workflow and insights
-- `new sql.sql` — SQL queries, aggregations, and data preparation logic
-- `PYTHON FINAL.zip` — Python scripts and Jupyter notebooks for data processing and financial analysis
-- `power bi statemnt.zip` — Power BI data models, DAX measures, and interactive dashboard files
-- `data. tablaeu.zip` — Tableau workbook and dataset files
-- `README.md` — Project documentation and technical overview
+📐 **Layout & Rules:**
 
----
+- Consistent navigation across all tools (sidebar or top bar).
+- Synced filters: Company, Year, Quarter.
+- 4–6 KPI cards per page.
+- Question-based titles.
 
-## Key Deliverables
-1. **Data Cleaning & Preparation:** Structuring and validating 4,640 rows covering 4 years of financial records for Fawry and eFinance.
-2. **Analytical Querying & Scripting:** Extracting financial metrics and comparative ratios using SQL and Python.
-3. **Interactive BI Dashboards & Reports:** Building multi-tool visualizations in Power BI, Tableau, and Excel with standardized `M`/`B` formatting, P&L conditional formatting, and brand palettes (`#1B4B57` and `#B40000`).
-4. **Presentation & Documentation:** Delivering both a structured presentation deck and a written English project report.
+📦 **Project Scope:**
+
+- Excel and Python workflows for data collection, cleaning, and validation.
+- SQL schema and analytical queries for KPIs and financial ratios.
+- Power BI and Tableau dashboards with synced filters and consistent layout.
+- Quarterly data for 4 years (Q1–Q4), unit: EGP million.
+- Company comparison: eFinance vs Fawry.
+
+🛠️ **Tech Stack:**
+Excel · SQL · Python · Power BI · Tableau
+
+📅 **Project Plan (5 Weeks)**
+
+| Week | Phase | Main deliverables |
+|---|---|---|
+| 1 | Project definition and data understanding | Business questions, KPI list, data sources, and data dictionary |
+| 2 | Data preparation | Collecting financial statements, cleaning, standardizing units (EGP million), and balance-sheet validation |
+| 3 | Data modeling and analysis | SQL schema, KPI and ratio calculations, and initial findings |
+| 4 | Dashboard development | Power BI and Tableau dashboards, synced filters, and KPI cards |
+| 5 | Testing and delivery | QA, findings validation, GitHub publishing, and final presentation |
+
+✅ **Project Outcomes:**
+
+- 5 interactive dashboards
+- Financial and ratio analysis
+- Company comparison (eFinance vs Fawry)
+- Validated balance sheet (Assets = Liabilities + Equity)
+- Actionable investment insights
+
+## Submission
+
+| Deliverable | What to open |
+|---|---|
+| [Live Tableau Dashboard](TABLEAU_PUBLIC_LINK) | Explore the five dashboards online with the Company, Year, and Quarter filters. |
+| [Data (Excel)](https://github.com/USERNAME/REPO/blob/main/Data) | Review the cleaned quarterly financial statements. |
+| [Python analysis notebook](https://github.com/USERNAME/REPO/blob/main/Python) | Review data preparation, validation, and ratio analysis. |
+| [SQL](https://github.com/USERNAME/REPO/blob/main/SQL) | Browse the schema, analytical queries, and ERD. |
+| [Power BI](https://github.com/USERNAME/REPO/blob/main/Power%20BI) | Download the Power BI report. |
+| [Tableau](https://github.com/USERNAME/REPO/blob/main/Tableau) | Download the Tableau workbook. |
+| [Infography](https://github.com/USERNAME/REPO/blob/main/Infography/Infography.png) | View the project infographic. |
+| [Final presentation](https://github.com/USERNAME/REPO/blob/main/Presentation) | Download the PowerPoint presentation. |
+
+Tableau Public hosts the live dashboard. All figures are in EGP million and come from the companies' published quarterly financial statements.
