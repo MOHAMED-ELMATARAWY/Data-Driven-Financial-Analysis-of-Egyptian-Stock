@@ -1,5 +1,4 @@
 # Data-Driven-Financial-Analysis-of-Egyptian-Stock
-Python-based financial analysis and data visualization tools for the Egyptian Stock Market (EGX)
 # Financial Performance Dashboard – EGX (eFinance & Fawry)
 
 📎 **Project Name:**
@@ -98,4 +97,4 @@ Excel · SQL · Python · Power BI · Tableau
 | [Infography](https://github.com/USERNAME/REPO/blob/main/Infography/Infography.png) | View the project infographic. |
 | [Final presentation](https://github.com/USERNAME/REPO/blob/main/Presentation) | Download the PowerPoint presentation. |
 
-Tableau Public hosts the live dashboard. All figures are in EGP million and come from the companies' published quarterly financial statements.
+Tableau Public hosts the live dashboard. All figures are in EGP million and come from the companies' published quarterly financial statements..
